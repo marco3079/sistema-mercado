@@ -1,4 +1,4 @@
-FROM docker:28-cli
+FROM docker:29-cli
 RUN apk add --no-cache git nodejs tzdata
 WORKDIR /app
 COPY servidor.js ./
